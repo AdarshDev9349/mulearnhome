@@ -13,8 +13,8 @@
     {
       "username": "alvin-dennis",
       "commits": 0,
-      "prs_opened": 22,
-      "prs_merged": 21,
+      "prs_opened": 25,
+      "prs_merged": 24,
       "issues_opened": 0,
       "issues_closed": 0,
       "displayname": "Alvin Dennis"
@@ -22,8 +22,8 @@
     {
       "username": "DevWithPranav",
       "commits": 0,
-      "prs_opened": 20,
-      "prs_merged": 19,
+      "prs_opened": 24,
+      "prs_merged": 23,
       "issues_opened": 0,
       "issues_closed": 0,
       "displayname": "Pranav P"
@@ -122,18 +122,18 @@
     },
     {
       "username": "alvin-dennis",
-      "commits": 1397,
-      "prs_opened": 301,
-      "prs_merged": 285,
+      "commits": 1409,
+      "prs_opened": 304,
+      "prs_merged": 288,
       "issues_opened": 36,
       "issues_closed": 31,
       "displayname": "Alvin Dennis"
     },
     {
       "username": "DevWithPranav",
-      "commits": 987,
-      "prs_opened": 471,
-      "prs_merged": 460,
+      "commits": 992,
+      "prs_opened": 475,
+      "prs_merged": 464,
       "issues_opened": 3,
       "issues_closed": 3,
       "displayname": "Pranav P"
