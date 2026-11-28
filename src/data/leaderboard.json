@@ -56,6 +56,15 @@
       "displayname": "Harshil P"
     },
     {
+      "username": "afifshowfeer",
+      "commits": 0,
+      "prs_opened": 2,
+      "prs_merged": 1,
+      "issues_opened": 0,
+      "issues_closed": 0,
+      "displayname": "Afif Showfeer"
+    },
+    {
       "username": "github-actions[bot]",
       "commits": 0,
       "prs_opened": 1,
@@ -63,15 +72,6 @@
       "issues_opened": 0,
       "issues_closed": 0,
       "displayname": "github-actions[bot]"
-    },
-    {
-      "username": "afifshowfeer",
-      "commits": 0,
-      "prs_opened": 1,
-      "prs_merged": 1,
-      "issues_opened": 0,
-      "issues_closed": 0,
-      "displayname": "Afif Showfeer"
     },
     {
       "username": "febin-d",
