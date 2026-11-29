@@ -4,8 +4,8 @@
     {
       "username": "awindsr",
       "commits": 0,
-      "prs_opened": 113,
-      "prs_merged": 103,
+      "prs_opened": 117,
+      "prs_merged": 108,
       "issues_opened": 171,
       "issues_closed": 0,
       "displayname": "Awindsr"
@@ -13,8 +13,8 @@
     {
       "username": "alvin-dennis",
       "commits": 0,
-      "prs_opened": 29,
-      "prs_merged": 29,
+      "prs_opened": 31,
+      "prs_merged": 31,
       "issues_opened": 0,
       "issues_closed": 0,
       "displayname": "Alvin Dennis"
@@ -22,8 +22,8 @@
     {
       "username": "DevWithPranav",
       "commits": 0,
-      "prs_opened": 26,
-      "prs_merged": 25,
+      "prs_opened": 27,
+      "prs_merged": 26,
       "issues_opened": 0,
       "issues_closed": 0,
       "displayname": "Pranav P"
@@ -59,7 +59,7 @@
       "username": "afifshowfeer",
       "commits": 0,
       "prs_opened": 2,
-      "prs_merged": 1,
+      "prs_merged": 2,
       "issues_opened": 0,
       "issues_closed": 0,
       "displayname": "Afif Showfeer"
@@ -113,27 +113,27 @@
     },
     {
       "username": "awindsr",
-      "commits": 1817,
-      "prs_opened": 477,
-      "prs_merged": 460,
+      "commits": 1819,
+      "prs_opened": 481,
+      "prs_merged": 465,
       "issues_opened": 390,
       "issues_closed": 112,
       "displayname": "Awindsr"
     },
     {
       "username": "alvin-dennis",
-      "commits": 1418,
-      "prs_opened": 308,
-      "prs_merged": 293,
+      "commits": 1424,
+      "prs_opened": 310,
+      "prs_merged": 295,
       "issues_opened": 36,
       "issues_closed": 31,
       "displayname": "Alvin Dennis"
     },
     {
       "username": "DevWithPranav",
-      "commits": 994,
-      "prs_opened": 477,
-      "prs_merged": 466,
+      "commits": 995,
+      "prs_opened": 478,
+      "prs_merged": 467,
       "issues_opened": 3,
       "issues_closed": 3,
       "displayname": "Pranav P"
