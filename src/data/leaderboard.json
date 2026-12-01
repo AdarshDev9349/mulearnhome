@@ -1,95 +1,95 @@
 {
-  "month": "2026-11",
+  "month": "2026-12",
   "monthly": [
-    {
-      "username": "awindsr",
-      "commits": 0,
-      "prs_opened": 132,
-      "prs_merged": 122,
-      "issues_opened": 171,
-      "issues_closed": 0,
-      "displayname": "Awindsr"
-    },
-    {
-      "username": "alvin-dennis",
-      "commits": 0,
-      "prs_opened": 31,
-      "prs_merged": 31,
-      "issues_opened": 0,
-      "issues_closed": 0,
-      "displayname": "Alvin Dennis"
-    },
     {
       "username": "DevWithPranav",
       "commits": 0,
-      "prs_opened": 27,
-      "prs_merged": 26,
+      "prs_opened": 3,
+      "prs_merged": 2,
       "issues_opened": 0,
       "issues_closed": 0,
       "displayname": "Pranav P"
     },
     {
-      "username": "sachin-raj-m",
-      "commits": 0,
-      "prs_opened": 11,
-      "prs_merged": 10,
-      "issues_opened": 0,
-      "issues_closed": 0,
-      "displayname": "Sachin Raj"
-    },
-    {
-      "username": "nanda-kshr",
-      "commits": 0,
-      "prs_opened": 6,
-      "prs_merged": 6,
-      "issues_opened": 0,
-      "issues_closed": 0,
-      "displayname": "Nandakishore P"
-    },
-    {
-      "username": "erzer12",
-      "commits": 0,
-      "prs_opened": 2,
-      "prs_merged": 2,
-      "issues_opened": 0,
-      "issues_closed": 0,
-      "displayname": "Harshil P"
-    },
-    {
-      "username": "afifshowfeer",
-      "commits": 0,
-      "prs_opened": 2,
-      "prs_merged": 2,
-      "issues_opened": 0,
-      "issues_closed": 0,
-      "displayname": "Afif Showfeer"
-    },
-    {
-      "username": "github-actions[bot]",
-      "commits": 0,
-      "prs_opened": 1,
-      "prs_merged": 1,
-      "issues_opened": 0,
-      "issues_closed": 0,
-      "displayname": "github-actions[bot]"
-    },
-    {
-      "username": "febin-d",
+      "username": "awindsr",
       "commits": 0,
       "prs_opened": 1,
       "prs_merged": 0,
       "issues_opened": 0,
       "issues_closed": 0,
-      "displayname": "Febin Daniel"
+      "displayname": "Awindsr"
     },
     {
-      "username": "shounakjoshi88-a11y",
+      "username": "A6rron",
       "commits": 0,
-      "prs_opened": 1,
+      "prs_opened": 0,
       "prs_merged": 0,
       "issues_opened": 0,
       "issues_closed": 0,
-      "displayname": "Shounak Joshi"
+      "displayname": "Aaron Shaji"
+    },
+    {
+      "username": "markspector111",
+      "commits": 0,
+      "prs_opened": 0,
+      "prs_merged": 0,
+      "issues_opened": 0,
+      "issues_closed": 0,
+      "displayname": "mark spector"
+    },
+    {
+      "username": "JUDU-13",
+      "commits": 0,
+      "prs_opened": 0,
+      "prs_merged": 0,
+      "issues_opened": 0,
+      "issues_closed": 0,
+      "displayname": "JAIDON GILL SHAJAN"
+    },
+    {
+      "username": "ahamedjishfaanms",
+      "commits": 0,
+      "prs_opened": 0,
+      "prs_merged": 0,
+      "issues_opened": 0,
+      "issues_closed": 0,
+      "displayname": "Ahamed Jishfaan"
+    },
+    {
+      "username": "Kochouseph26John",
+      "commits": 0,
+      "prs_opened": 0,
+      "prs_merged": 0,
+      "issues_opened": 0,
+      "issues_closed": 0,
+      "displayname": "Kochouseph John"
+    },
+    {
+      "username": "AshneLinzon",
+      "commits": 0,
+      "prs_opened": 0,
+      "prs_merged": 0,
+      "issues_opened": 0,
+      "issues_closed": 0,
+      "displayname": "AshneLinzon"
+    },
+    {
+      "username": "Anand-S-G",
+      "commits": 0,
+      "prs_opened": 0,
+      "prs_merged": 0,
+      "issues_opened": 0,
+      "issues_closed": 0,
+      "displayname": "Anand SG"
+    },
+    {
+      "username": "Anandhakryshnan",
+      "commits": 0,
+      "prs_opened": 0,
+      "prs_merged": 0,
+      "issues_opened": 0,
+      "issues_closed": 0,
+      "displayname": "Anandha Krishnan"
     }
   ],
   "overall": [
@@ -113,27 +113,27 @@
     },
     {
       "username": "awindsr",
-      "commits": 1819,
-      "prs_opened": 496,
-      "prs_merged": 479,
+      "commits": 1823,
+      "prs_opened": 498,
+      "prs_merged": 480,
       "issues_opened": 390,
-      "issues_closed": 112,
+      "issues_closed": 208,
       "displayname": "Awindsr"
     },
     {
       "username": "alvin-dennis",
-      "commits": 1424,
-      "prs_opened": 310,
-      "prs_merged": 295,
+      "commits": 1426,
+      "prs_opened": 312,
+      "prs_merged": 297,
       "issues_opened": 36,
       "issues_closed": 31,
       "displayname": "Alvin Dennis"
     },
     {
       "username": "DevWithPranav",
-      "commits": 995,
-      "prs_opened": 478,
-      "prs_merged": 467,
+      "commits": 1010,
+      "prs_opened": 488,
+      "prs_merged": 475,
       "issues_opened": 3,
       "issues_closed": 3,
       "displayname": "Pranav P"
@@ -184,5 +184,5 @@
       "displayname": "mark spector"
     }
   ],
-  "date": "November 2026"
+  "date": "December 2026"
 }
