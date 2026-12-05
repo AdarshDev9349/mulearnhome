@@ -4,17 +4,17 @@
     {
       "username": "awindsr",
       "commits": 0,
-      "prs_opened": 14,
-      "prs_merged": 13,
-      "issues_opened": 2,
-      "issues_closed": 2,
+      "prs_opened": 60,
+      "prs_merged": 60,
+      "issues_opened": 6,
+      "issues_closed": 5,
       "displayname": "Awindsr"
     },
     {
       "username": "sachin-raj-m",
       "commits": 0,
-      "prs_opened": 6,
-      "prs_merged": 6,
+      "prs_opened": 12,
+      "prs_merged": 12,
       "issues_opened": 0,
       "issues_closed": 0,
       "displayname": "Sachin Raj"
@@ -24,9 +24,18 @@
       "commits": 0,
       "prs_opened": 0,
       "prs_merged": 0,
-      "issues_opened": 10,
+      "issues_opened": 15,
       "issues_closed": 0,
       "displayname": "Amith Abey Stephen"
+    },
+    {
+      "username": "github-actions[bot]",
+      "commits": 0,
+      "prs_opened": 5,
+      "prs_merged": 4,
+      "issues_opened": 0,
+      "issues_closed": 0,
+      "displayname": "github-actions[bot]"
     },
     {
       "username": "DevWithPranav",
@@ -38,13 +47,22 @@
       "displayname": "Pranav P"
     },
     {
-      "username": "github-actions[bot]",
+      "username": "AdhwaithAS",
+      "commits": 0,
+      "prs_opened": 0,
+      "prs_merged": 0,
+      "issues_opened": 1,
+      "issues_closed": 0,
+      "displayname": "Adhwaith A S"
+    },
+    {
+      "username": "dependabot[bot]",
       "commits": 0,
       "prs_opened": 1,
-      "prs_merged": 1,
+      "prs_merged": 0,
       "issues_opened": 0,
       "issues_closed": 0,
-      "displayname": "github-actions[bot]"
+      "displayname": "dependabot[bot]"
     },
     {
       "username": "muhammedr7025",
@@ -56,40 +74,22 @@
       "displayname": "Muhammed R"
     },
     {
-      "username": "AswinAsok",
+      "username": "alvin-dennis",
       "commits": 0,
       "prs_opened": 0,
       "prs_merged": 0,
       "issues_opened": 0,
       "issues_closed": 0,
-      "displayname": "Aswin Asok"
+      "displayname": "Alvin Dennis"
     },
     {
-      "username": "Jenin82",
+      "username": "erzer12",
       "commits": 0,
       "prs_opened": 0,
       "prs_merged": 0,
       "issues_opened": 0,
       "issues_closed": 0,
-      "displayname": "Jenin Joseph"
-    },
-    {
-      "username": "Jovit-Mathew236",
-      "commits": 0,
-      "prs_opened": 0,
-      "prs_merged": 0,
-      "issues_opened": 0,
-      "issues_closed": 0,
-      "displayname": "Jovit Mathew"
-    },
-    {
-      "username": "notS0LD13R",
-      "commits": 0,
-      "prs_opened": 0,
-      "prs_merged": 0,
-      "issues_opened": 0,
-      "issues_closed": 0,
-      "displayname": "Joel T Vadakekalam"
+      "displayname": "Harshil P"
     }
   ],
   "overall": [
@@ -113,11 +113,11 @@
     },
     {
       "username": "awindsr",
-      "commits": 1837,
-      "prs_opened": 511,
-      "prs_merged": 493,
-      "issues_opened": 392,
-      "issues_closed": 210,
+      "commits": 1945,
+      "prs_opened": 557,
+      "prs_merged": 542,
+      "issues_opened": 396,
+      "issues_closed": 213,
       "displayname": "Awindsr"
     },
     {
