@@ -4,19 +4,19 @@
     {
       "username": "awindsr",
       "commits": 0,
-      "prs_opened": 60,
-      "prs_merged": 60,
-      "issues_opened": 6,
-      "issues_closed": 5,
+      "prs_opened": 70,
+      "prs_merged": 70,
+      "issues_opened": 7,
+      "issues_closed": 7,
       "displayname": "Awindsr"
     },
     {
       "username": "sachin-raj-m",
       "commits": 0,
-      "prs_opened": 12,
-      "prs_merged": 12,
-      "issues_opened": 0,
-      "issues_closed": 0,
+      "prs_opened": 35,
+      "prs_merged": 35,
+      "issues_opened": 3,
+      "issues_closed": 1,
       "displayname": "Sachin Raj"
     },
     {
@@ -24,8 +24,8 @@
       "commits": 0,
       "prs_opened": 0,
       "prs_merged": 0,
-      "issues_opened": 15,
-      "issues_closed": 0,
+      "issues_opened": 17,
+      "issues_closed": 11,
       "displayname": "Amith Abey Stephen"
     },
     {
@@ -40,7 +40,7 @@
     {
       "username": "DevWithPranav",
       "commits": 0,
-      "prs_opened": 3,
+      "prs_opened": 4,
       "prs_merged": 2,
       "issues_opened": 0,
       "issues_closed": 0,
@@ -65,31 +65,31 @@
       "displayname": "dependabot[bot]"
     },
     {
-      "username": "muhammedr7025",
+      "username": "AswinAsok",
       "commits": 0,
       "prs_opened": 0,
       "prs_merged": 0,
       "issues_opened": 0,
       "issues_closed": 0,
-      "displayname": "Muhammed R"
+      "displayname": "Aswin Asok"
     },
     {
-      "username": "alvin-dennis",
+      "username": "Jenin82",
       "commits": 0,
       "prs_opened": 0,
       "prs_merged": 0,
       "issues_opened": 0,
       "issues_closed": 0,
-      "displayname": "Alvin Dennis"
+      "displayname": "Jenin Joseph"
     },
     {
-      "username": "erzer12",
+      "username": "Jovit-Mathew236",
       "commits": 0,
       "prs_opened": 0,
       "prs_merged": 0,
       "issues_opened": 0,
       "issues_closed": 0,
-      "displayname": "Harshil P"
+      "displayname": "Jovit Mathew"
     }
   ],
   "overall": [
@@ -113,11 +113,11 @@
     },
     {
       "username": "awindsr",
-      "commits": 1945,
-      "prs_opened": 557,
-      "prs_merged": 542,
-      "issues_opened": 396,
-      "issues_closed": 213,
+      "commits": 1950,
+      "prs_opened": 567,
+      "prs_merged": 552,
+      "issues_opened": 397,
+      "issues_closed": 215,
       "displayname": "Awindsr"
     },
     {
@@ -132,7 +132,7 @@
     {
       "username": "DevWithPranav",
       "commits": 1010,
-      "prs_opened": 488,
+      "prs_opened": 489,
       "prs_merged": 475,
       "issues_opened": 3,
       "issues_closed": 3,
