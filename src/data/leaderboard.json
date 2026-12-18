@@ -22,8 +22,8 @@
     {
       "username": "DevWithPranav",
       "commits": 0,
-      "prs_opened": 65,
-      "prs_merged": 58,
+      "prs_opened": 74,
+      "prs_merged": 65,
       "issues_opened": 0,
       "issues_closed": 0,
       "displayname": "Pranav P"
@@ -31,8 +31,8 @@
     {
       "username": "alvin-dennis",
       "commits": 0,
-      "prs_opened": 26,
-      "prs_merged": 26,
+      "prs_opened": 30,
+      "prs_merged": 29,
       "issues_opened": 0,
       "issues_closed": 0,
       "displayname": "Alvin Dennis"
@@ -65,15 +65,6 @@
       "displayname": "Vedha"
     },
     {
-      "username": "Akshayvs-Tech",
-      "commits": 0,
-      "prs_opened": 1,
-      "prs_merged": 1,
-      "issues_opened": 0,
-      "issues_closed": 0,
-      "displayname": "Akshay v s"
-    },
-    {
       "username": "MKH-coder",
       "commits": 0,
       "prs_opened": 2,
@@ -81,6 +72,15 @@
       "issues_opened": 0,
       "issues_closed": 0,
       "displayname": "Mukund Krishna.H"
+    },
+    {
+      "username": "Akshayvs-Tech",
+      "commits": 0,
+      "prs_opened": 1,
+      "prs_merged": 1,
+      "issues_opened": 0,
+      "issues_closed": 0,
+      "displayname": "Akshay v s"
     },
     {
       "username": "AdhwaithAS",
@@ -122,18 +122,18 @@
     },
     {
       "username": "alvin-dennis",
-      "commits": 1473,
-      "prs_opened": 338,
-      "prs_merged": 323,
+      "commits": 1481,
+      "prs_opened": 342,
+      "prs_merged": 326,
       "issues_opened": 36,
       "issues_closed": 31,
       "displayname": "Alvin Dennis"
     },
     {
       "username": "DevWithPranav",
-      "commits": 1106,
-      "prs_opened": 550,
-      "prs_merged": 532,
+      "commits": 1112,
+      "prs_opened": 559,
+      "prs_merged": 539,
       "issues_opened": 3,
       "issues_closed": 3,
       "displayname": "Pranav P"
