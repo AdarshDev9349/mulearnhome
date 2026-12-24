@@ -47,6 +47,15 @@
       "displayname": "Amith Abey Stephen"
     },
     {
+      "username": "vedhavk",
+      "commits": 0,
+      "prs_opened": 6,
+      "prs_merged": 6,
+      "issues_opened": 0,
+      "issues_closed": 0,
+      "displayname": "Vedha"
+    },
+    {
       "username": "github-actions[bot]",
       "commits": 0,
       "prs_opened": 6,
@@ -54,15 +63,6 @@
       "issues_opened": 0,
       "issues_closed": 0,
       "displayname": "github-actions[bot]"
-    },
-    {
-      "username": "vedhavk",
-      "commits": 0,
-      "prs_opened": 5,
-      "prs_merged": 5,
-      "issues_opened": 0,
-      "issues_closed": 0,
-      "displayname": "Vedha"
     },
     {
       "username": "MKH-coder",
@@ -113,7 +113,7 @@
     },
     {
       "username": "awindsr",
-      "commits": 2025,
+      "commits": 2026,
       "prs_opened": 618,
       "prs_merged": 597,
       "issues_opened": 403,
@@ -131,7 +131,7 @@
     },
     {
       "username": "alvin-dennis",
-      "commits": 1481,
+      "commits": 1482,
       "prs_opened": 342,
       "prs_merged": 327,
       "issues_opened": 36,
