@@ -2,6 +2,33 @@
   "month": "2027-01",
   "monthly": [
     {
+      "username": "awindsr",
+      "commits": 0,
+      "prs_opened": 3,
+      "prs_merged": 3,
+      "issues_opened": 0,
+      "issues_closed": 0,
+      "displayname": "Awindsr"
+    },
+    {
+      "username": "niyamaryl",
+      "commits": 0,
+      "prs_opened": 2,
+      "prs_merged": 0,
+      "issues_opened": 0,
+      "issues_closed": 0,
+      "displayname": "Niya Mary L"
+    },
+    {
+      "username": "juditjj",
+      "commits": 0,
+      "prs_opened": 1,
+      "prs_merged": 0,
+      "issues_opened": 0,
+      "issues_closed": 0,
+      "displayname": "Judit Joby Joseph"
+    },
+    {
       "username": "DevWithPranav",
       "commits": 0,
       "prs_opened": 0,
@@ -27,24 +54,6 @@
       "issues_opened": 0,
       "issues_closed": 0,
       "displayname": "Vedha"
-    },
-    {
-      "username": "niyamaryl",
-      "commits": 0,
-      "prs_opened": 0,
-      "prs_merged": 0,
-      "issues_opened": 0,
-      "issues_closed": 0,
-      "displayname": "Niya Mary L"
-    },
-    {
-      "username": "awindsr",
-      "commits": 0,
-      "prs_opened": 0,
-      "prs_merged": 0,
-      "issues_opened": 0,
-      "issues_closed": 0,
-      "displayname": "Awindsr"
     },
     {
       "username": "sachin-raj-m",
@@ -81,15 +90,6 @@
       "issues_opened": 0,
       "issues_closed": 0,
       "displayname": "Kochouseph John"
-    },
-    {
-      "username": "elementaryrock",
-      "commits": 0,
-      "prs_opened": 0,
-      "prs_merged": 0,
-      "issues_opened": 0,
-      "issues_closed": 0,
-      "displayname": "Maanas MS"
     }
   ],
   "overall": [
@@ -113,9 +113,9 @@
     },
     {
       "username": "awindsr",
-      "commits": 2311,
-      "prs_opened": 623,
-      "prs_merged": 604,
+      "commits": 2466,
+      "prs_opened": 626,
+      "prs_merged": 607,
       "issues_opened": 404,
       "issues_closed": 215,
       "displayname": "Awindsr"
